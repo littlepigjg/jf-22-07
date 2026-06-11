@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom';
-import { CircleDot, Trophy, Users, Bot, ChevronRight, Play, BookOpenCheck } from 'lucide-react';
+import { CircleDot, Trophy, Users, Bot, ChevronRight, Play, BookOpenCheck, GraduationCap } from 'lucide-react';
 import { useGameStore } from '../stores/useGameStore';
 import type { GameMode, PlayMode } from '../game/types';
 import { loadSettings, saveSettings } from '../utils/storage';
@@ -144,6 +144,14 @@ export default function MainMenu() {
           >
             <BookOpenCheck className="w-5 h-5" />
             <span>查看历史回放</span>
+          </button>
+
+          <button
+            onClick={() => navigate('/tutorial')}
+            className="w-full rounded-xl py-3.5 bg-zinc-800/60 hover:bg-zinc-800 border border-zinc-700/60 text-zinc-300 hover:text-emerald-300 font-semibold tracking-wider transition-all flex items-center justify-center gap-2 hover:border-emerald-600/50"
+          >
+            <GraduationCap className="w-5 h-5" />
+            <span>新手教程</span>
           </button>
         </div>
 
